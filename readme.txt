@@ -2,9 +2,9 @@
 Contributors: skfreelancers, saqibabbasi
 Tags: learndash, identity verification, course security, quiz, checkpoints
 Requires at least: 6.0
-Tested up to: 7.1
+Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 1.0.1
+Stable tag: 1.0.2
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -79,6 +79,10 @@ No — answers are stored using the same one-way password hashing WordPress uses
 4. Admin Logs screen.
 
 == Changelog ==
+
+= 1.0.2 =
+* Compatibility: tested with WordPress 7.2.
+* No changes to features, settings or stored data.
 
 = 1.0.1 =
 * Fixed: text domain now matches the plugin's actual WordPress.org slug (courseverify-student-identity-checkpoints).
